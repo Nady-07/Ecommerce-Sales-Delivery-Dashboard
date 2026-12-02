@@ -8,7 +8,7 @@
 
 An interactive Excel dashboard built on a Power Pivot data model tracking **$3.44M** net revenue, **21,150** orders, regional demand, and delivery reliability across Brazilian states.
 
-[Live Portfolio ↗](https://nady-07.github.io/portfolio/#portfolio) · [Download .XLSX File](./Ecommerce_Project.xlsx) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b)
+[Live Portfolio ↗](https://mohamedalnady.com/#portfolio) · [Download .XLSX File](./Ecommerce_Project.xlsx) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b)
 
 ---
 
@@ -172,4 +172,4 @@ Licensed under the [MIT License](./LICENSE).
 ---
 
 **Mohamed Al Nady** — *Data & Business Intelligence Analyst*  
-[Live Portfolio ↗](https://nady-07.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b) · [Email](mailto:mohamednady0@outlook.com) · [GitHub](https://github.com/Nady-07)
+[Live Portfolio ↗](https://mohamedalnady.com/) · [LinkedIn](https://www.linkedin.com/in/mohamed-alnady-52b87123b) · [Email](mailto:mohamednady0@outlook.com) · [GitHub](https://github.com/Nady-07)
